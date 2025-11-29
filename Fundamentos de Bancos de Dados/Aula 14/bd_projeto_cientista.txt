@@ -1,0 +1,22 @@
+group: cientistas
+
+Cientista = { cod_cientista:number nome_cientista
+	1 "Albert Einstein"
+	2 "Donald Ervin Knuth"
+	3 "Edger Dijkstra"
+}
+
+Projeto = { cod_projeto:number nome_projeto horas_projeto:number vlr_projeto:number
+	1 "Manhattan Project" 1000 100000
+	2 "Complexity Analysis" 200 10000
+	3 "Theoretical Phisics" 100 1000
+}
+
+Alocacao = { cod_cientista:number cod_projeto:number
+	1 1
+	2 1
+	3 1
+	2 2
+	2 3
+	3 3
+}
